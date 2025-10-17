@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g fill="#e6e9ef" stroke="#cfd6e6" stroke-width="4">
+    <path d="M200 150c0-40 40-60 80-60h240c40 0 80 20 80 60v120c0 40-40 80-80 80H280c-40 0-80-40-80-80V150z"/>
+  </g>
+  <text x="400" y="600" font-size="36" text-anchor="middle" fill="#9aa6bf">T-SHIRT MOCKUP</text>
+</svg>
